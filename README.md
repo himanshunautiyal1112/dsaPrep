@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0120-triangle](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0120-triangle) |
 | [0152-maximum-product-subarray](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0152-maximum-product-subarray) |
+| [0200-number-of-islands](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0215-kth-largest-element-in-an-array) |
 | [0307-range-sum-query-mutable](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0307-range-sum-query-mutable) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0063-unique-paths-ii](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0064-minimum-path-sum) |
+| [0200-number-of-islands](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0200-number-of-islands) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0741-cherry-pickup](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0741-cherry-pickup) |
 | [0931-minimum-falling-path-sum](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0931-minimum-falling-path-sum) |
@@ -166,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0200-number-of-islands) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0226-invert-binary-tree](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0230-kth-smallest-element-in-a-bst) |
@@ -195,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0226-invert-binary-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0653-two-sum-iv-input-is-a-bst) |
@@ -429,6 +433,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0200-number-of-islands) |
 | [0785-is-graph-bipartite](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0785-is-graph-bipartite) |
 ## Graph Coloring
 |  |
