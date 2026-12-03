@@ -3,12 +3,18 @@ public:
     int subarraySum(vector<int>& nums, int k) {
         int total = 0;
 
+        unordered_map<int, int> m;
+        int prefix = 0;
+        m[0] = 1;
+
         for(int i=0; i<nums.size(); i++) {
-            int sum = 0;
-            for(int j=i; j<nums.size(); j++) {
-                sum+=nums[j];
-                if(sum == k)
-                total++;
+            prefix+=nums[i];
+
+            if(m.count(prefix-k)) {
+                total+=m[prefix-k];
+                m[prefix]++;
+            } else {
+                m[prefix]++;
             }
         }
 
