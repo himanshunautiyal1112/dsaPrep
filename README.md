@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0208-implement-trie-prefix-tree](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0208-implement-trie-prefix-tree) |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0091-decode-ways](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0091-decode-ways) |
 | [0132-palindrome-partitioning-ii](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0132-palindrome-partitioning-ii) |
 | [0208-implement-trie-prefix-tree](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0208-implement-trie-prefix-tree) |
@@ -466,4 +468,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0455-assign-cookies) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
