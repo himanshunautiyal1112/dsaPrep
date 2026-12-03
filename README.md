@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0740-delete-and-earn](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0740-delete-and-earn) |
 | [0741-cherry-pickup](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0741-cherry-pickup) |
 | [0746-min-cost-climbing-stairs](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0746-min-cost-climbing-stairs) |
+| [0860-lemonade-change](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0860-lemonade-change) |
 | [0931-minimum-falling-path-sum](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0931-minimum-falling-path-sum) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1046-last-stone-weight](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/1046-last-stone-weight) |
@@ -454,6 +455,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0455-assign-cookies) |
+| [0860-lemonade-change](https://github.com/himanshunautiyal1112/dsaPrep/tree/master/0860-lemonade-change) |
 ## Quicksort
 |  |
 | ------- |
