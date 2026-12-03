@@ -25,7 +25,7 @@ public:
 
         dp[0] = 0;
         dp[1] = house2[0];
-        dp[2] = max(house1[0], house1[1]);
+        dp[2] = max(house2[0], house2[1]);
 
         for(int i=2; i<house2.size(); i++) {
             dp[0] = dp[1];
